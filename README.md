@@ -1,5 +1,3 @@
-# hakoniwa-drone-vr-initial-setup
-
 # 箱庭ドローン Quest 3 導入手順（model1.apk をインストールして起動するまで）
 
 ## 1. はじめに
@@ -40,17 +38,21 @@ Quest 3 は初期状態ではMetaのストアからインストールしたア�
 
 ### 2.1 開発者チームを作る
 
-2.1.1 PCまたはスマホのブラウザで、Meta Horizon Developer Dashboard の「Create New Team」ページを開く
+2.1.1 PCまたはスマホのブラウザで、Meta Horizon Developer Dashboard の[Create New Team ページ](https://developers.meta.com/vr/manage/organizations/create/)を開く
 
 2.1.2 Quest 3 に使っているMetaアカウントでログインする
 
-2.1.3 必要事項を入力してチームを作成する
+2.1.3 チーム名を入力して「Submit」を押す。名前はストアで配布するアプリに表示されるため慎重に決める（個人利用なら自分の名前などで問題ない）
+
+2.1.4 開発者向けNDA（秘密保持契約）が表示されたら「I Agree」を選び、もう一度「Submit」を押す。「My Apps」ページが開けば完了
+
+画面の表記は「Team」と「Organization」が混在しますが、同じものです。スマホ専用のアプリはなく、PCと同じWebページをスマホのブラウザで開きます。画面の見え方は機種で異なる場合があります。
 
 ### 2.2 アカウントを認証する
 
-2.2.1 Developer Dashboard の「Verification」タブを開く
+2.2.1 [認証ページ](https://developers.meta.com/vr/manage/verify/)（Developer Dashboard の「Verification」タブ）を開き、必要ならMetaアカウントでログインする
 
-2.2.2 画面に表示される2つの方法のうち、どちらかで本人確認を行う
+2.2.2 次のどちらかで本人確認を行う。携帯電話番号を登録してSMSの二段階認証を設定するか、支払い方法を追加する（PayPalは対象外）。スマホなら電話番号の登録が手軽ですが、SMSに対応した国・携帯会社である必要があります
 
 開発者モードを有効にする前に、チームへの所属と認証の両方が必要です。
 
@@ -179,3 +181,4 @@ VR内で長いURLを打つのはつらいため、次の方法を試してみる
 - [Meta: Unity開発向けのデバイス設定（ADBによるインストール）](https://developers.meta.com/horizon/documentation/unity/unity-req/)
 - [UploadVR: VR Android File Managerが削除された記事](https://www.uploadvr.com/meta-delists-quest-app-let-you-install-apks-without-pc/)
 - [hakoniwa-unity-drone リリース v3.1.2](https://github.com/hakoniwalab/hakoniwa-unity-drone/releases/tag/v3.1.2)
+- [Meta: チームの作成とメンバー管理](https://developers.meta.com/vr/resources/publish-large-organizations/)
